@@ -1,0 +1,15 @@
+# secrets / local config
+.env
+
+# environments and caches
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# generated exports
+exports/
+
+# editor / tool state
+.claude/
+.vscode/

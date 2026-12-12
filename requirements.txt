@@ -1,0 +1,9 @@
+pyodbc
+ollama
+qdrant-client
+python-dotenv
+pydantic-settings
+pyyaml
+openpyxl
+reportlab
+pytest

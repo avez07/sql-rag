@@ -1,0 +1,11 @@
+notes:
+  - text: "Total spent / revenue / sales by a customer = SUM(OrderItems.LineTotal) joined OrderItems.OrderID = Orders.OrderID and Orders.CustomerID = Customers.CustomerID."
+    tables: [Customers, Orders, OrderItems]
+  - text: "Payments / money paid by a user = SUM(UserPayments.Amount). UserPayments links to Users by UserID and to Orders by OrderID."
+    tables: [UserPayments, Users, Orders]
+  - text: "Customer city or location is in Customers.City. Customers link to Users through Customers.UserID."
+    tables: [Customers, Users]
+  - text: "Orders are placed by Customers (Orders.CustomerID). Orders.AssignedUserID is the staff user handling the order, not the buyer."
+    tables: [Orders, Customers, Users]
+  - text: "Total number of users / how many users / count users = COUNT(*) FROM Users. Count customers with COUNT(*) FROM Customers. Never use AuditLogs, Sessions or other log tables to count entities."
+    tables: [Users, Customers]
