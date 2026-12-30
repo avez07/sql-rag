@@ -7,3 +7,4 @@ pyyaml
 openpyxl
 reportlab
 pytest
+sqlglot
